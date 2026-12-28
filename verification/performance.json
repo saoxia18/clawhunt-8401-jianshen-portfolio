@@ -1,0 +1,8 @@
+{
+  "sample": "Chromium requestAnimationFrame; 1440×1000; headless desktop",
+  "frames": 302,
+  "elapsedMs": 5016.4,
+  "averageFps": 60.00318953831433,
+  "thresholdFps": 50,
+  "pass": true
+}

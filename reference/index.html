@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121310" />
+    <meta name="description" content="林见深——生成艺术与空间装置。让风、磁场、声音与数据获得可见的形状。" />
+    <title>林见深 · 生成艺术与空间装置</title>
+    <script>
+      (() => {
+        let saved = null;
+        try { saved = localStorage.getItem("jianshen-theme"); } catch (_) {}
+        const theme = saved === "light" || saved === "dark"
+          ? saved
+          : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

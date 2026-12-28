@@ -1,0 +1,18 @@
+{
+  "sourceHadNoNodeModules": true,
+  "sourceHadNoDist": true,
+  "npmCiExit": 0,
+  "buildExit": 0,
+  "testExit": 0,
+  "passingTests": 11,
+  "failedTests": 0,
+  "previewPort": 8402,
+  "actualNodeVersion": "v22.23.2",
+  "targetNodeVersion": "Node 20 LTS (cloud verification pending)",
+  "hostAdjustment": "npm_config_include=dev was required because host npm config omit=dev; package defaults and CI use standard npm ci",
+  "logs": [
+    "clean-npm-ci.log",
+    "clean-build.log",
+    "clean-test.log"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "task": 8401,
+  "pass": true,
+  "checks": {
+    "artworks": 12,
+    "rubricItems": 24,
+    "playwrightExpected": 11,
+    "manifestFiles": 90
+  },
+  "errors": []
+}

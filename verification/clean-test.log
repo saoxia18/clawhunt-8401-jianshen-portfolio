@@ -1,0 +1,43 @@
+
+> jianshen-generative-portfolio@1.0.0 pretest
+> npm run build
+
+
+> jianshen-generative-portfolio@1.0.0 build
+> tsc -b && vite build
+
+vite v6.1.0 building for production...
+transforming...
+✓ 33 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.97 kB │ gzip:  0.62 kB
+dist/assets/index-Bfg1mjbd.css   20.79 kB │ gzip:  5.17 kB
+dist/assets/index-DQuMOR1o.js   168.90 kB │ gzip: 57.13 kB
+✓ built in 309ms
+
+> jianshen-generative-portfolio@1.0.0 test
+> playwright test
+
+[WebServer] (node:90510) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 11 tests using 1 worker
+
+(node:90512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:90512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 portfolio.spec.ts:19:1 › BR-01/02: production page renders 12 unique works without runtime or image errors (1.8s)
+  ✓  2 portfolio.spec.ts:38:1 › BR-02: combined medium/year filters, result count, empty state and reset match source data (979ms)
+  ✓  3 portfolio.spec.ts:68:1 › BR-03: Lightbox keyboard navigation, full metadata, scroll containment and focus return (1.3s)
+  ✓  4 portfolio.spec.ts:105:1 › BR-05: exact light colors, contrast, persistence and early theme initialization (2.4s)
+  ✓  5 portfolio.spec.ts:134:1 › BR-01: pause/resume and off-screen suspension control the actual animation loop (1.0s)
+  ✓  6 portfolio.spec.ts:146:1 › BR-01: reduced-motion renders a stable static Canvas and disables continuous animation (1.5s)
+  ✓  7 portfolio.spec.ts:159:1 › BR-04: exhibition timeline is operable by mouse and keyboard (827ms)
+  ✓  8 portfolio.spec.ts:172:1 › BR-06: invalid and valid contact submissions expose complete local-only feedback (2.1s)
+  ✓  9 portfolio.spec.ts:194:1 › BR-07: all target widths have no horizontal overflow and controls meet touch target floor (2.6s)
+  ✓  10 portfolio.spec.ts:217:1 › BR-08: semantic landmarks, labels and in-page navigation targets are complete (2.9s)
+  ✓  11 portfolio.spec.ts:233:1 › QUANT-01: Canvas averages at least 50 FPS over a real five-second rAF sample (6.3s)
+
+  11 passed (24.5s)

@@ -1,0 +1,102 @@
+{
+  "renderer": "Playwright Chromium",
+  "deterministicSvgSeeds": true,
+  "artworks": [
+    {
+      "id": "tidal-memory",
+      "pngBytes": 1257161,
+      "width": 1200,
+      "height": 900,
+      "seed": 840101,
+      "sha256Png": "56052fee546e3d31e281fbe68423488ae4dcb6c8c058c25151ccb5c66768415f"
+    },
+    {
+      "id": "folds-of-light",
+      "pngBytes": 170715,
+      "width": 1200,
+      "height": 900,
+      "seed": 840102,
+      "sha256Png": "f899754c1e3bdd5798bb32415f79e93c835da620d9d881164a8dae2135721324"
+    },
+    {
+      "id": "coordinates-of-wind",
+      "pngBytes": 348687,
+      "width": 1200,
+      "height": 900,
+      "seed": 840103,
+      "sha256Png": "cc26e79801f06747ecd3500b74b10dcfbc22d9de52f991ef961baa9675362b3b"
+    },
+    {
+      "id": "urban-breathing",
+      "pngBytes": 8660,
+      "width": 1200,
+      "height": 900,
+      "seed": 840104,
+      "sha256Png": "71507a16a39207b3e71b6a0fd12ba6c27c6815773414913c314f159ea73242a1"
+    },
+    {
+      "id": "silent-magnetic-field",
+      "pngBytes": 286168,
+      "width": 1200,
+      "height": 900,
+      "seed": 840105,
+      "sha256Png": "d111398f2e58bcf347322962c11f9a123fa6762ecda55ce0ca3701f4529631f3"
+    },
+    {
+      "id": "data-tundra",
+      "pngBytes": 403973,
+      "width": 1200,
+      "height": 900,
+      "seed": 840106,
+      "sha256Png": "cd73350fbf2e3cc67796564cca99a137ed509e98a81f7b01d4def33ccb517690"
+    },
+    {
+      "id": "beacon-in-the-dark",
+      "pngBytes": 350692,
+      "width": 1200,
+      "height": 900,
+      "seed": 840107,
+      "sha256Png": "f97ebdc1e03ed25d6851c3abfb386a70756eaee99d8a8696de1e8cd14068d89d"
+    },
+    {
+      "id": "gravity-garden",
+      "pngBytes": 607134,
+      "width": 1200,
+      "height": 900,
+      "seed": 840108,
+      "sha256Png": "939cc9c1f61683911b997ac80d3e1a71762fec9ad3c19f5ff34257e05a482064"
+    },
+    {
+      "id": "time-slices",
+      "pngBytes": 279567,
+      "width": 1200,
+      "height": 900,
+      "seed": 840109,
+      "sha256Png": "469d8587bd9ef43dce200497cb6d8e9176a60981ec4df03edd3b9e36eed431a1"
+    },
+    {
+      "id": "blue-echo",
+      "pngBytes": 1267576,
+      "width": 1200,
+      "height": 900,
+      "seed": 840110,
+      "sha256Png": "7320a340780c423df5452d13c13bccbeff21afc9a1c711edd17161ceb7df6500"
+    },
+    {
+      "id": "stardust-machine",
+      "pngBytes": 117098,
+      "width": 1200,
+      "height": 900,
+      "seed": 840111,
+      "sha256Png": "e9b7c07fd5362b8505266cbb1ce0c859d6d8c0ba084ab34da046f60952164e88"
+    },
+    {
+      "id": "spatial-verses",
+      "pngBytes": 150378,
+      "width": 1200,
+      "height": 900,
+      "seed": 840112,
+      "sha256Png": "e67702e0466cc508603b3025671ee1b9e9a00dbbb2e40fc42c514b2062a822b1"
+    }
+  ]
+}

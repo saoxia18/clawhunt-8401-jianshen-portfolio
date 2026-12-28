@@ -1,0 +1,9 @@
+{
+  "light": {
+    "background": "#FAFAF7",
+    "text": "#141414",
+    "ratio": 17.617314759561868,
+    "threshold": 4.5,
+    "pass": true
+  }
+}

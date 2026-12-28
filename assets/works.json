@@ -1,0 +1,245 @@
+{
+  "fictionalArtist": "林见深",
+  "works": [
+    {
+      "id": "tidal-memory",
+      "title": "潮汐记忆",
+      "englishTitle": "Tidal Memory",
+      "year": 2025,
+      "medium": "生成影像",
+      "seed": 840101,
+      "generator": "loops",
+      "image": "/artworks/tidal-memory.png",
+      "sourceSvg": "assets/tidal-memory.svg",
+      "description": "采集一段海岸线七日内的潮汐数据，让往复的水位成为一幅缓慢展开的记忆地形。",
+      "palette": [
+        "#182722",
+        "#B8E2CF",
+        "#F26A45"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "c53d0ea32139a3b3f2ab560562d05dae21fe3da15b9ec5598269c5d999f54b1a"
+    },
+    {
+      "id": "folds-of-light",
+      "title": "光的褶皱",
+      "englishTitle": "Folds of Light",
+      "year": 2024,
+      "medium": "生成影像",
+      "seed": 840102,
+      "generator": "folds",
+      "image": "/artworks/folds-of-light.png",
+      "sourceSvg": "assets/folds-of-light.svg",
+      "description": "将日光穿过旧厂房玻璃窗的折射轨迹折叠成十二层半透明平面，光因此拥有了重量。",
+      "palette": [
+        "#E8E3D8",
+        "#192B2B",
+        "#E25538"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "d50c13f4a11fc3963ab80fbb3e6cc18e6a6980b69c8f1f84ad73d544d955c3de"
+    },
+    {
+      "id": "coordinates-of-wind",
+      "title": "风之坐标",
+      "englishTitle": "Coordinates of Wind",
+      "year": 2025,
+      "medium": "装置",
+      "seed": 840103,
+      "generator": "field",
+      "image": "/artworks/coordinates-of-wind.png",
+      "sourceSvg": "assets/coordinates-of-wind.svg",
+      "description": "风速、方向和观者的移动共同牵动悬挂线阵，以不可见的气流重写空间的坐标。",
+      "palette": [
+        "#152021",
+        "#D8FF64",
+        "#7DABA1"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "a8ca6980c4518a9084ee8b21b3486889ada52fb5dbb4503574ddeda155791373"
+    },
+    {
+      "id": "urban-breathing",
+      "title": "城市呼吸",
+      "englishTitle": "Urban Breathing",
+      "year": 2023,
+      "medium": "装置",
+      "seed": 840104,
+      "generator": "bars",
+      "image": "/artworks/urban-breathing.png",
+      "sourceSvg": "assets/urban-breathing.svg",
+      "description": "把城市昼夜的声音振幅转译为呼吸般起伏的立面，建筑不再是静止的边界。",
+      "palette": [
+        "#DDDCD2",
+        "#273C34",
+        "#EB6848"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "44a4cb85dcbe16c38c14908bfeb322824cece4776d8290a0c37ef6679239a4df"
+    },
+    {
+      "id": "silent-magnetic-field",
+      "title": "无声磁场",
+      "englishTitle": "Silent Magnetic Field",
+      "year": 2025,
+      "medium": "装置",
+      "seed": 840105,
+      "generator": "magnetic",
+      "image": "/artworks/silent-magnetic-field.png",
+      "sourceSvg": "assets/silent-magnetic-field.svg",
+      "description": "一百二十枚磁针围绕观众的位置偏转，在无接触的牵引中显露个体与场域的关系。",
+      "palette": [
+        "#121516",
+        "#DDE4D5",
+        "#D8FF64"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "1f8ae99fb733ad99485f267a5e3905035c09dceb2318361ac406f2cec4d7c986"
+    },
+    {
+      "id": "data-tundra",
+      "title": "数据苔原",
+      "englishTitle": "Data Tundra",
+      "year": 2024,
+      "medium": "数据绘画",
+      "seed": 840106,
+      "generator": "tundra",
+      "image": "/artworks/data-tundra.png",
+      "sourceSvg": "assets/data-tundra.svg",
+      "description": "以高寒生态的长期观测数据为养分，生成一片不断向画面边缘蔓延的数字植被。",
+      "palette": [
+        "#DBE0D1",
+        "#2E4538",
+        "#A6553D"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "b22d52ddfbb6cf38d0f6c2d02a435b05f48f6b6950e370afa03bce297e717b0f"
+    },
+    {
+      "id": "beacon-in-the-dark",
+      "title": "暗夜信标",
+      "englishTitle": "Beacon in the Dark",
+      "year": 2023,
+      "medium": "装置",
+      "seed": 840107,
+      "generator": "beacon",
+      "image": "/artworks/beacon-in-the-dark.png",
+      "sourceSvg": "assets/beacon-in-the-dark.svg",
+      "description": "在黑暗展厅里，一道微光回应远处的脚步；靠近、停留与离开构成无声的通信。",
+      "palette": [
+        "#16191B",
+        "#E9E5D8",
+        "#FC724A"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "870e44914b54520ae55bbbe6037ba35f2196c4d825278e093b8613cebb75e8a7"
+    },
+    {
+      "id": "gravity-garden",
+      "title": "引力花园",
+      "englishTitle": "Gravity Garden",
+      "year": 2025,
+      "medium": "数据绘画",
+      "seed": 840108,
+      "generator": "garden",
+      "image": "/artworks/gravity-garden.png",
+      "sourceSvg": "assets/gravity-garden.svg",
+      "description": "模拟数百个微小天体之间的引力，让轨迹彼此缠绕，生长为一座没有重力的花园。",
+      "palette": [
+        "#E8E2D6",
+        "#263C30",
+        "#EC6541"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "046174414a659e9658cac2bdf2ea434526a04339f05a383aef8b3e41567b74ba"
+    },
+    {
+      "id": "time-slices",
+      "title": "时间切片",
+      "englishTitle": "Time Slices",
+      "year": 2024,
+      "medium": "生成影像",
+      "seed": 840109,
+      "generator": "slices",
+      "image": "/artworks/time-slices.png",
+      "sourceSvg": "assets/time-slices.svg",
+      "description": "把同一空间二十四小时的变化压缩为时间断层，每一层都保存一次不可返回的此刻。",
+      "palette": [
+        "#222C2B",
+        "#D9E7D6",
+        "#E66D4B"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "c5939e18454ba7f6db2b9ea5babdabc1335d3fd85edb088a594673747647e6f7"
+    },
+    {
+      "id": "blue-echo",
+      "title": "蓝色回声",
+      "englishTitle": "Blue Echo",
+      "year": 2025,
+      "medium": "声音视觉",
+      "seed": 840110,
+      "generator": "echo",
+      "image": "/artworks/blue-echo.png",
+      "sourceSvg": "assets/blue-echo.svg",
+      "description": "低频声音推动水面细纹，蓝绿色的回声沿着圆形波场扩散，触碰空间的边界。",
+      "palette": [
+        "#12252D",
+        "#8CB9C5",
+        "#D8FF64"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "912a61648de4c690a953cdfe30f4f50b4caf2cb53792072de74750c64c6f6e43"
+    },
+    {
+      "id": "stardust-machine",
+      "title": "星尘机器",
+      "englishTitle": "Stardust Machine",
+      "year": 2023,
+      "medium": "数据绘画",
+      "seed": 840111,
+      "generator": "stardust",
+      "image": "/artworks/stardust-machine.png",
+      "sourceSvg": "assets/stardust-machine.svg",
+      "description": "一台想象中的机械持续收集星尘，轨道、齿轮与粒子共同记录它不曾发生的运行。",
+      "palette": [
+        "#E3DED1",
+        "#2D3631",
+        "#CF6341"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "80f2ac5144623f6f3ba654c798f2c3061cd46102e7ce89351639c0a146182ff3"
+    },
+    {
+      "id": "spatial-verses",
+      "title": "空间诗行",
+      "englishTitle": "Spatial Verses",
+      "year": 2024,
+      "medium": "声音视觉",
+      "seed": 840112,
+      "generator": "verses",
+      "image": "/artworks/spatial-verses.png",
+      "sourceSvg": "assets/spatial-verses.svg",
+      "description": "将朗读诗歌时的停顿转译为悬挂在空间中的细线，沉默与声音获得了相同的形状。",
+      "palette": [
+        "#182421",
+        "#D9E7D2",
+        "#D8FF64"
+      ],
+      "dimensions": "1200 × 900 px",
+      "license": "CC0-1.0",
+      "sha256Svg": "7a0216e2da560075041bd72ba4ce331fce91cf12412fad08a84d62f68caf4b34"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "scale": [
+    "是",
+    "否"
+  ],
+  "allPass": true,
+  "results": {
+    "V-01": {
+      "result": "是",
+      "pass": true,
+      "evidence": "desktop-dark.png"
+    },
+    "V-02": {
+      "result": "是",
+      "pass": true,
+      "evidence": "contrast.json"
+    },
+    "V-03": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "V-04": {
+      "result": "是",
+      "pass": true,
+      "evidence": "artwork-contact-sheet.png + render_manifest.json"
+    },
+    "V-05": {
+      "result": "是",
+      "pass": true,
+      "evidence": "responsive.json + responsive screenshots"
+    },
+    "V-06": {
+      "result": "是",
+      "pass": true,
+      "evidence": "lightbox-desktop.png"
+    },
+    "V-07": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-01": {
+      "result": "是",
+      "pass": true,
+      "evidence": "filter-metrics.json + playwright-report.json"
+    },
+    "F-02": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-03": {
+      "result": "是",
+      "pass": true,
+      "evidence": "lightbox-desktop.png + interaction-trace.zip"
+    },
+    "F-04": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-05": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-06": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-07": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "F-08": {
+      "result": "是",
+      "pass": true,
+      "evidence": "contact-success.png + interaction-trace.zip"
+    },
+    "F-09": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "Q-01": {
+      "result": "是",
+      "pass": true,
+      "evidence": "performance.json"
+    },
+    "Q-02": {
+      "result": "是",
+      "pass": true,
+      "evidence": "filter-metrics.json"
+    },
+    "Q-03": {
+      "result": "是",
+      "pass": true,
+      "evidence": "playwright-report.json"
+    },
+    "Q-04": {
+      "result": "是",
+      "pass": true,
+      "evidence": "responsive.json"
+    },
+    "Q-05": {
+      "result": "是",
+      "pass": true,
+      "evidence": "responsive.json"
+    },
+    "Q-06": {
+      "result": "是",
+      "pass": true,
+      "evidence": "clean-npm-ci.log + clean-build.log + clean-test.log"
+    },
+    "Q-07": {
+      "result": "是",
+      "pass": true,
+      "evidence": "audit-result.json"
+    },
+    "Q-08": {
+      "result": "是",
+      "pass": true,
+      "evidence": "file-manifest.json + audit-result.json"
+    }
+  }
+}

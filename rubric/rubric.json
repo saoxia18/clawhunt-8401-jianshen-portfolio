@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "task": "ClawHunt #8401",
+  "title": "林见深个人作品集",
+  "scale": ["是", "否"],
+  "command": "cd reference && npm ci && npm test",
+  "items": [
+    {"id":"V-01","dimension":"视觉","criterion":"首屏全宽 Canvas 流场与上层标题","check":"Playwright BR-01/02 + desktop-dark.png","pass":"Canvas 覆盖首屏；标题和 CTA 位于流场上层且无遮挡"},
+    {"id":"V-02","dimension":"视觉","criterion":"浅色主题精确色值与正文对比度","check":"Playwright BR-05 + contrast.json","pass":"背景 #FAFAF7、正文 #141414，对比度 ≥4.5:1"},
+    {"id":"V-03","dimension":"视觉","criterion":"深色主题精确色值","check":"Playwright BR-01/02","pass":"背景 rgb(18,19,16)、正文 rgb(238,239,230)"},
+    {"id":"V-04","dimension":"视觉","criterion":"12 件作品的构图与尺寸","check":"artwork-contact-sheet.png + audit_delivery.py","pass":"12 个不同 id 与不同图片，每张 1200×900，均有 SVG 和种子"},
+    {"id":"V-05","dimension":"视觉","criterion":"桌面与移动布局","check":"responsive-1024.png + responsive-768.png + mobile-light.png","pass":"桌面多列、390px 单列，无裁切与页面横溢"},
+    {"id":"V-06","dimension":"视觉","criterion":"Lightbox 全视口详情","check":"Playwright BR-03 + lightbox-desktop.png","pass":"详情层覆盖全视口，图片与全部约定元数据可见"},
+    {"id":"V-07","dimension":"视觉","criterion":"焦点、标签和可访问名称","check":"Playwright BR-08 + 键盘复核","pass":"焦点可见；一个 main/h1；表单有 label；导航有名称"},
+    {"id":"F-01","dimension":"功能","criterion":"媒介 + 年份双维过滤","check":"Playwright BR-02","pass":"装置+2025 仅有两件指定作品，计数为 2"},
+    {"id":"F-02","dimension":"功能","criterion":"空状态和恢复","check":"Playwright BR-02","pass":"装置+2024 为空；重置后恢复 12 件"},
+    {"id":"F-03","dimension":"功能","criterion":"Lightbox 键盘与焦点管理","check":"Playwright BR-03","pass":"右右左切换正确；Escape 关闭且焦点返回；背景不滚动"},
+    {"id":"F-04","dimension":"功能","criterion":"暂停、继续与离屏暂停","check":"Playwright pause/resume","pass":"暂停 false、继续 true、离屏 false"},
+    {"id":"F-05","dimension":"功能","criterion":"reduced-motion 静态降级","check":"Playwright reduced-motion","pass":"两次静态帧截图一致，无持续循环"},
+    {"id":"F-06","dimension":"功能","criterion":"主题持久化与初始化","check":"Playwright BR-05","pass":"主题写入 localStorage，刷新后保持"},
+    {"id":"F-07","dimension":"功能","criterion":"展览时间轴展开/收起","check":"Playwright BR-04","pass":"鼠标和 Space 均切换 details open 与内容显示"},
+    {"id":"F-08","dimension":"功能","criterion":"联系表单全状态与诚实反馈","check":"Playwright BR-06 + contact-success.png","pass":"非法/合法/处理中/成功反馈正确，首个错误聚焦，无非 GET 请求，明示未发送"},
+    {"id":"F-09","dimension":"功能","criterion":"导航与页内链接","check":"Playwright BR-08","pass":"锚点均存在且导航/CTA 到达真实区块，无死按钮"},
+    {"id":"Q-01","dimension":"定量","criterion":"桌面 Canvas 5 秒平均帧率","check":"Playwright QUANT-01 + performance.json","pass":"连续采样 ≥5000ms，平均 FPS ≥50"},
+    {"id":"Q-02","dimension":"定量","criterion":"筛选 DOM 更新耗时","check":"Playwright BR-02 + filter-metrics.json","pass":"点击筛选至连续两帧完成 <100ms"},
+    {"id":"Q-03","dimension":"定量","criterion":"作品图片请求与解码","check":"Playwright BR-01/02","pass":"12 个 URL 成功且解码为 1200×900，404 数为 0"},
+    {"id":"Q-04","dimension":"定量","criterion":"四档页面横向溢出","check":"Playwright BR-07 + responsive.json","pass":"四档 document/body scrollWidth 均 ≤ innerWidth"},
+    {"id":"Q-05","dimension":"定量","criterion":"可见控件触控尺寸","check":"Playwright BR-07","pass":"四档可见 button/a/select 宽高均 ≥44 CSS px"},
+    {"id":"Q-06","dimension":"定量","criterion":"干净环境构建与生产复跑","check":"无 node_modules/dist 副本执行 npm ci + build + test","pass":"安装、构建、preview 与全部用例退出码为 0"},
+    {"id":"Q-07","dimension":"定量","criterion":"静态独立运行与无外部业务请求","check":"断网复核 + audit_delivery.py","pass":"仅需静态服务器，无外链素材、业务 API、密钥或数据库"},
+    {"id":"Q-08","dimension":"定量","criterion":"四件套、验证与授权完整性","check":"目录检查 + audit_delivery.py","pass":"目录文件齐全、哈希匹配、许可列明，审计退出码为 0"}
+  ]
+}
