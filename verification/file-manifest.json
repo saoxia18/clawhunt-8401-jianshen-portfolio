@@ -1,7 +1,7 @@
 {
   "algorithm": "SHA256",
   "files": {
-    ".github/workflows/verify.yml": "92641aad19007a2182e50f321f10b264d363454443b9bf3d6771fc572349f3e0",
+    ".github/workflows/verify.yml": "dc7c824cdf5a94eb9df38968560d5acc62f62362109d8bc336973e854ba80102",
     ".gitignore": "7103cffaedf532477fc7d23c9bf20e6229b7871de8b077f0d596330d20d39cb9",
     "LICENSE_SOURCES.md": "fd59094dacf53d7dccb08f3325be4fcafa34a65b72db5fe650089ef23360124f",
     "README.md": "b8ba1fc854addc687743e8f37652a2de0c612e7343eccc7fccea94cd0bb81e25",
